@@ -47,4 +47,47 @@
 #     print("Hello World")
 
 
+# list
+# list = ["sachin","sameer"]
+# print(list)
+# list.append("atul")
+# print(list)
+# list.remove('atul')
+# print(list)
+
+
+# #dict
+# dictl = {"name":"sachin","age":25,"city":"delhi"}
+# print(dictl)
+# dictl.update({"name":"sameer"})
+# print(dictl)
+# dictl.pop("age")
+# print(dictl)
+
+
+
+# #tuple
+# tuples = ("sachin","sameer")
+# print(tuples)
+# print(tuples.count("sachin"))
+# print(tuples.count("sameer"))
+
+
+fruits = ["apple","banana","cherry"]
+people = ["sachin","sameer","satu","Nitish"]
+
+
+
+# for fruit in fruits:
+#     print(fruit)
+
+# for person in people:
+#     print(person)
+
+# for i,f in enumerate(fruits):
+#     print(str(i) + " -> " + f)
+
+
+for i in range(len(fruits)):
+    print(i)
 
