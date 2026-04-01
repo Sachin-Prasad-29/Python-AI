@@ -73,8 +73,8 @@
 # print(tuples.count("sameer"))
 
 
-fruits = ["apple","banana","cherry"]
-people = ["sachin","sameer","satu","Nitish"]
+# fruits = ["apple","banana","cherry"]
+# people = ["sachin","sameer","satu","Nitish"]
 
 
 
@@ -88,6 +88,32 @@ people = ["sachin","sameer","satu","Nitish"]
 #     print(str(i) + " -> " + f)
 
 
-for i in range(len(fruits)):
-    print(i)
+# for i in range(len(fruits)):
+#     print(i)
 
+
+
+
+def allSum(list):
+    sum = 0
+    for i in list:
+        sum += i
+    return sum
+
+print(allSum([1,2,3,4,5]))
+
+
+def addTwo(a,b=10):
+    return a+b
+
+print(addTwo(10))
+print(addTwo(20,50))
+
+def twoSum(a:int,b:int) -> int:
+    return a+b
+
+def addString(a:str,b:str | None) -> str:
+    return None
+
+print(twoSum(10,20))
+print(addString("sachin","prasad"))
